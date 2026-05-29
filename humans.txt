@@ -1,0 +1,14 @@
+#team
+  Dascalu Elena
+  Sebastian Boga
+  Medeea Boamfa
+  Rares Irimus
+  
+#tech
+  PHP
+  GitHUB
+  ngix
+  JSON
+  
+#url
+  https://orase.peviitor.ro/

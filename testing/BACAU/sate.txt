@@ -1,0 +1,650 @@
+AGAS
+Agăș
+Beleghet
+Coșnea
+Cotumba
+Diaconești
+Goioasa
+Preluci
+Sulța
+
+ARDEOANI
+Ardeoani
+Leontinești
+
+ASAU
+Asău
+Apa Asău
+Ciobănuș
+Lunca Asău
+Păltiniș
+Straja
+
+BALCANI
+Balcani
+Frumoasa
+Ludași
+Schitu Frumoasa
+
+BARSANESTI
+Bârsănești
+Albele
+Brătești
+Caraclău
+
+BERESTI-BISTRITA
+Berești-Bistrița
+Brad
+Climești
+Pădureni
+
+BERESTI-TAZLAU
+Berești-Tazlău
+Boșoteni
+Enăchești
+Prisaca
+Românești
+Tescani
+Turluianu
+
+BERZUNTI
+Berzunți
+Buda
+Dragomir
+
+BLAGESTI
+Blăgești
+Buda
+Poiana Negustorului
+Țârdenii Mari
+Valea lui Ion
+
+BOGDANESTI
+Bogdănești
+Filipești
+
+BRUSTUROASA
+Brusturoasa
+Buruieniș
+Buruienișu de Sus
+Camenca
+Cuchiniș
+Hângănești
+
+BUCIUMI
+Buciumi
+Răcăuți
+
+BUHOCI
+Buhoci
+Bijghir
+Buhocel
+Coteni
+Dospinești
+
+CASIN
+Cașin
+Curița
+
+CAIUTI
+Căiuți
+Blidari
+Boiștea
+Florești
+Heltiu
+Mărcești
+Popeni
+Pralea
+Vrânceni
+
+CLEJA
+Cleja
+Somușca
+Valea Mică
+
+COLONESTI
+Colonești
+Călini
+Poiana
+Satu Nou
+Spria
+Valea Mare
+Zăpodia
+
+CORBASCA
+Corbasca
+Băcioiu
+Marvila
+Pogleț
+Rogoaza
+Scărișoara
+Vâlcele
+
+COTOFANESTI
+Coțofănești
+Bâlca
+Boiștea de Jos
+Borșani
+Tămășoaia
+
+DAMIENESTI
+Dămienești
+Călugăreni
+Drăgești
+Pădureni
+
+DEALU MORII
+Dealu Morii
+Banca
+Bălănești
+Blaga
+Boboș
+Bodeasa
+Bostănești
+Calapodești
+Căuia
+Dorofei
+Ghionoaia
+Grădești
+Negulești
+Tăvădărești
+
+DOFTEANA
+Dofteana
+Bogata
+Cucuieți
+Hăghiac
+Larga
+Seaca
+Ștefan Vodă
+
+FARAOANI
+Faraoani
+
+FILIPENI
+Filipeni
+Bălaia
+Brad
+Fruntești
+Mărăști
+Pădureni
+Slobozia
+Valea Boțului
+
+FILIPESTI
+Filipești
+Boanța
+Cârligi
+Cornești
+Cotu Grosului
+Galbeni
+Hârlești
+Onișcani
+
+GAICEANA
+Găiceana
+Arini
+Huțu
+Popești
+
+GARLENI
+Gârlenii de Sus
+Gârleni
+Lespezi
+Șurina
+
+GHIMES-FAGET
+Făget
+Bolovăniș
+Făgetu de Sus
+Ghimeș
+Răchitiș
+Tărhăuși
+
+GIOSENI
+Gioseni
+
+GLAVANESTI
+Glăvănești
+Frumușelu
+Muncelu
+Putredeni
+Răzeșu
+
+GURA VAI
+Gura Văii
+Capăta
+Dumbrava
+Motocești
+Păltinata
+Temelia
+
+HELEGIU
+Helegiu
+Brătila
+Deleni
+Drăgugești
+
+HEMEIUS
+Hemeiuș
+Fântânele
+Lilieci
+
+HORGESTI
+Horgești
+Bazga
+Galeri
+Mărăscu
+Răcătău de Jos
+Răcătău-Răzeși
+Recea
+Sohodor
+
+HURUIESTI
+Huruiești
+Căpotești
+Florești
+Fundoaia
+Ocheni
+Perchiu
+Prădaiș
+
+ITESTI
+Itești
+Ciumași
+Dumbrava
+Făgețel
+
+IZVORU BERHECIULUI
+Izvoru Berheciului
+Antohești
+Băimac
+Făghieni
+Obârșia
+Oțelești
+Pădureni
+
+LET E A VECHE
+Letea Veche
+Holt
+Radomirești
+Ruși-Ciutea
+Siretu
+
+LIPOVA
+Lipova
+Mâlosu
+Satu Nou
+Valea Caselor
+Valea Hogei
+Valea Mărului
+Valea Moșneagului
+
+LIVEZI
+Livezi
+Bălăneasa
+Orășa
+Poiana
+Prăjoaia
+Scăriga
+
+LUIZI-CALUGARA
+Luizi-Călugăra
+Osebiți
+
+MAGIRESTI
+Măgirești
+Prăjești
+Stănești
+Șesuri
+Valea Arinilor
+
+MAGURA
+Măgura
+Crihan
+Dealu Mare
+Sohodol
+
+MANASTIREA CASIN
+Mănăstirea Cașin
+Lupești
+Pârvulești
+Scutaru
+
+MARGINENI
+Mărgineni
+Barați
+Luncani
+Pădureni
+Podiș
+Poiana
+Trebeș
+Valea Budului
+
+MOTOSENI
+Motoșeni
+Bâclești
+Chetreni
+Chicerea
+Cociu
+Cornățelu
+Fântânele
+Fundătura
+Gura Crăiești
+Poiana
+Praja
+Rotăria
+Șendrești
+Țepoaia
+
+NEGRI
+Negri
+Brad
+Călinești
+Mâgla
+Poiana
+Ursoaia
+
+NICOLAE BALCESCU
+Nicolae Bălcescu
+Buchila
+Galbeni
+Lărguța
+Valea Seacă
+
+ODOBESTI
+Odobești
+Bălușa
+Ciuturești
+Tisa-Silvestri
+
+OITUZ
+Oituz
+Călcâi
+Ferestrău-Oituz
+Hârja
+Marginea
+Poiana Sărată
+
+ONCESTI
+Oncești
+Bărboasa
+Dealu Perjului
+Onceștii Vechi
+Satu Nou
+Tarnița
+Taula
+
+ORBENI
+Orbeni
+Scurta
+
+PALANCA
+Palanca
+Cădărești
+Ciugheș
+Pajiștea
+Popoiu
+
+PARAVA
+Parava
+Drăgușani
+Rădoaia
+Teiuș
+
+PARINCEA
+Parincea
+Barna
+Mileștii de Jos
+Mileștii de Sus
+Nănești
+Năstăseni
+Poieni
+Satu Nou
+Văleni
+Vladnic
+
+PANCESTI
+Pâncești
+Chilia Benei
+Dieneț
+Fulgeriș
+Fundu Văii
+Motoc
+Petrești
+Soci
+
+PARGARESTI
+Pârgărești
+Bahna
+Nicorești
+Pârâu Boghii
+Satu Nou
+
+PARJOL
+Pârjol
+Băhnășeni
+Bărnești
+Băsăști
+Câmpeni
+Hăineala
+Hemieni
+Pustiana
+Tărâța
+
+PLOPANA
+Plopana
+Budești
+Dorneni
+Fundu Tutovei
+Ițcani
+Rusenii Răzeși
+Rusenii de Sus
+Străminoasa
+Țâgâra
+
+PODU TURCULUI
+Podu Turcului
+Bălănești
+Căbești
+Fichitești
+Giurgioana
+Hanța
+Lehancea
+Plopu
+Răcușana
+Sârbi
+
+PODURI
+Poduri
+Bucșești
+Cernu
+Cornet
+Negreni
+Prohozești
+Valea Șoșii
+
+PRA JESTI
+Prăjești
+
+RACOVA
+Racova
+Gura Văii
+Hălmăcioaia
+Ilieși
+
+RACACIUNI
+Răcăciuni
+Ciucani
+Fundu Răcăciuni
+Gheorghe Doja
+Gâșteni
+Răstoaca
+
+RACHITOASA
+Răchitoasa
+Barcana
+Bucșa
+Buda
+Burdusaci
+Dănăila
+Dumbrava
+Farcașa
+Fundătura Răchitoasa
+Hăghiac
+Magazia
+Movilița
+Oprișești
+Putini
+Tochilea
+
+ROSIORI
+Roșiori
+Misihănești
+Negușeni
+Poieni
+Valea Mare
+Valea Mică
+
+SASCUT
+Sascut
+Berești
+Conțești
+Păncești
+Sascut-Sat
+Schineni
+Valea Nacului
+
+SANDULENI
+Sănduleni
+Bârzulești
+Coman
+Mateiești
+Stufu
+Tisa
+Verșești
+
+SARATA
+Sărata
+Bălțata
+
+SAUCESTI
+Săucești
+Bogdan Vodă
+Costei
+Schineni
+Siretu
+Șerbești
+
+SCORTENI
+Scorțeni
+Bogdănești
+Florești
+Grigoreni
+Stejaru
+Șerpeni
+
+SECUIENI
+Secuieni
+Berbinceni
+Chiticeni
+Fundeni
+Glodișoarele
+Valea Fânațului
+Văleni
+
+SOLONT
+Solonț
+Cucuieți
+Sărata
+
+STANISESTI
+Stănișești
+Balotești
+Belciuneasa
+Benești
+Crăiești
+Gorghești
+Slobozia
+Slobozia Nouă
+Văleni
+
+STRUGARI
+Strugari
+Cetățuia
+Iaz
+Nadișa
+Petricica
+Răchitișu
+
+STEFAN CEL MARE
+Ștefan cel Mare
+Bogdana
+Gutinaș
+Negoiești
+Rădeana
+Viisoara
+
+TAMASI
+Tamași
+Chetriș
+Furnicari
+
+TATARASTI
+Tătărăști
+Cornii de Jos
+Cornii de Sus
+Drăgești
+Gherdana
+Giurgeni
+Ungureni
+
+TRAIAN
+Traian
+Bogdănești
+Hertioana de Jos
+Hertioana-Răzeși
+Zăpodia
+
+UNGURENI
+Ungureni
+Bărtășești
+Bibirești
+Bota
+Botești
+Gârla Anei
+Viforeni
+Zlătari
+
+URECHESTI
+Urechești
+Cornățel
+Lunca Dochiei
+Satu Nou
+Slobozia
+
+VALEA SEACA
+Valea Seacă
+Cucova
+
+VULTURENI
+Vultureni
+Bosia
+Dădești
+Dorneni
+Ghilăvești
+Godineștii de Jos
+Godineștii de Sus
+Lichitișeni
+Medeleni
+Năzărioaia
+Reprivăț
+Tomozia
+Țigănești
+Valea Lupului
+Valea Merilor
+Valea Salciei
+
+ZEMES
+Zemeș
+Bolătău
